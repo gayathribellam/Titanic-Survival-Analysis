@@ -1,2 +1,6 @@
 __pycache__/
 .ipynb_checkpoints/
+
+/data/train.csv
+/data/test.csv
+submission.csv
